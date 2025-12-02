@@ -1,0 +1,2 @@
+# PashisAIStudio
+Ai Prompt new
